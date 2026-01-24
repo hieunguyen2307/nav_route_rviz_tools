@@ -1,0 +1,11 @@
+<library path="nav_route_rviz_tools">
+  <class name="nav_route_rviz_tools/Route Tool"
+         type="nav_route_rviz_tools::RouteTool"
+         base_class_type="rviz_common::Panel">
+    <description>
+      A panel for creating and editing route graphs in RViz2.
+      Allows adding/editing/removing nodes and edges, and saving/loading graphs in GeoJSON format.
+    </description>
+  </class>
+</library>
+
